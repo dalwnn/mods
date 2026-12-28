@@ -1,0 +1,11 @@
+{
+  "required": false,
+  "minVersion": "0.7",
+  "package": "net.modernchat.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MixinGuiChat",
+    "MixinGuiNewChat",
+    "MixinTabCompleter"
+  ]
+}

@@ -1,0 +1,37 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
+    }
+}
+apply plugin: 'net.minecraftforge.gradle.liteloader'
+
+version = '0.1.0'
+archivesBaseName = 'modernchat'
+sourceCompatibility = targetCompatibility = '1.8'
+
+minecraft {
+    version = '1.12.2'
+    mappings = 'snapshot_20171003'
+    runDir = 'run'
+}
+
+litemod {
+    json {
+        name = 'modernchat'
+        displayName = 'Modern Chat'
+        version = project.version
+        mcversion = '1.12.2'
+        revision = 1
+        mixinConfigs = ['mixins.modernchat.json']
+        author = 'dalwnn'
+        description = 'Modern 1.13+ chat suggestions, inline ghost preview, and persistent non-destructive chat history for 1.12.2.'
+    }
+}
+
+jar {
+    from litemod.outputs
+}

@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+build.number
+*.iml
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
